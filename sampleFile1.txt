@@ -1,4 +1,4 @@
 added changes.This is the first text file in local git hub repository.
-hhjgwq
-:wq
+updated text directly from github
+
 
